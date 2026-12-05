@@ -5,10 +5,10 @@ PKG_NAME:=ipq-wifi
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_URL=$(PROJECT_GIT)/project/firmware/qca-wireless.git
-PKG_SOURCE_DATE:=2026-11-12
-PKG_SOURCE_VERSION:=e1c4cbaf43917e19779dbf9f8e276e31116bcaef
-PKG_MIRROR_HASH:=2d525d7af66de1dc947aff2653669265ccad678424e7fdfe71aebc6c55692437
+PKG_SOURCE_URL=https://github.com/jackyaway/firmware_qca-wireless.git
+PKG_SOURCE_DATE:=2026-01-26
+PKG_SOURCE_VERSION:=a6044fe919f35d1e744b83e21bd3bd4e3fc4d6d6
+PKG_MIRROR_HASH:=67d527f41724cfbf6fa39a0ae0ae98344129a7a3ac7be87cfc76e31aac1b2d75
 PKG_FLAGS:=nonshared
 
 include $(INCLUDE_DIR)/package.mk
